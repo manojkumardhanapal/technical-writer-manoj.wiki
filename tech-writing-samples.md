@@ -1,2 +1,3 @@
-Welcome to the technical-writer-manoj wiki!
+# Microsoft style of technical writing 
+
 
