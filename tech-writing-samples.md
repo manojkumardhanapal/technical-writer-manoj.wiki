@@ -1,3 +1,6 @@
-# Microsoft style of technical writing 
+# Microsoft style of technical writing
+## ddlc 
+| column | column |
+--- |---
 
 
