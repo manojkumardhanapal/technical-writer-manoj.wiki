@@ -1,6 +1,6 @@
-# table of contents
-1. [my topic title](#title-of-my-document)
-2. [my topic subtitle](#my-topic-subtitle)|
+# INSTAGRAM
+1. [how to use Instagram ](#title-of-my-document)
+2. [how to post on Instagram ](#my-topic-subtitle)|
 
 
 # Microsoft style of technical writing
